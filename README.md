@@ -29,13 +29,13 @@ A hotel management web application built with **ASP.NET Core MVC** and **SQL Ser
 ![Home Page](screenshots/cartelhome.png)
 
 ### Rooms
-![Rooms](screenshots/rooms.png)
+![Rooms](screenshots/Rooms.png)
 
 ### Booking
 ![Booking](screenshots/cartelbooking.png)
 
 ### Admin Dashboard
-![Admin Dashboard](screenshots/cartel dashboard.png)
+![Admin Dashboard](screenshots/carteldashboard.png)
 ## ⚙️ Installation & Setup
 
 1. Clone the repository:
