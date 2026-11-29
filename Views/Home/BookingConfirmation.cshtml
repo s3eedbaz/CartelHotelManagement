@@ -1,0 +1,86 @@
+
+@model CartelHotelManagement.Models.BookingViewModel
+
+@{
+    ViewData["Title"] = "Booking Confirmation";
+}
+
+<div class="container-xxl py-5">
+    <div class="container">
+
+        <div class="text-center py-5">
+
+            <h1 class="text-primary mb-4">
+                Booking Request Submitted
+            </h1>
+
+            <p class="fs-5 mb-4">
+                Thank you, @Model.FullName.
+                Your booking request has been received.
+            </p>
+
+        </div>
+
+        <div class="bg-light rounded p-4 mx-auto"
+             style="max-width:700px;">
+
+            <h3 class="mb-4">
+                Request Details
+            </h3>
+
+            <p>
+                <strong>Name:</strong>
+                @Model.FullName
+            </p>
+
+            <p>
+                <strong>Email:</strong>
+                @Model.Email
+            </p>
+
+            <p>
+                <strong>Phone:</strong>
+                @Model.Phone
+            </p>
+
+            <p>
+                <strong>Room:</strong>
+                @Model.RoomType
+            </p>
+
+            <p>
+                <strong>Check-in:</strong>
+                @Model.CheckIn.ToString("yyyy-MM-dd")
+            </p>
+
+            <p>
+                <strong>Check-out:</strong>
+                @Model.CheckOut.ToString("yyyy-MM-dd")
+            </p>
+
+            <p>
+                <strong>Guests:</strong>
+                @Model.Guests
+            </p>
+
+            <p>
+                <strong>Special Requests:</strong>
+                @(string.IsNullOrWhiteSpace(Model.SpecialRequests)
+                    ? "None"
+                    : Model.SpecialRequests)
+            </p>
+
+        </div>
+
+        <div class="text-center mt-4">
+
+            <a asp-controller="Home"
+               asp-action="Index"
+               class="btn btn-primary py-3 px-5">
+                Return Home
+            </a>
+
+        </div>
+
+    </div>
+</div>

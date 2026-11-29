@@ -1,0 +1,79 @@
+@model CartelHotelManagement.Models.Room
+
+@{
+    ViewData["Title"] = "Room Details";
+}
+
+<div class="container py-5">
+    <div class="row justify-content-center">
+        <div class="col-md-8">
+
+            <h1 class="mb-4">Room Details</h1>
+
+            <div class="card shadow-sm">
+                <div class="card-body p-4">
+
+                    <dl class="row">
+
+                        <dt class="col-sm-4">Room Number</dt>
+                        <dd class="col-sm-8">@Model.RoomNumber</dd>
+
+                        <dt class="col-sm-4">Room Type</dt>
+                        <dd class="col-sm-8">
+                            @(Model.RoomType?.Name ?? "Unknown")
+                        </dd>
+
+                        <dt class="col-sm-4">Price Per Night</dt>
+                        <dd class="col-sm-8">
+                            @(Model.RoomType?.PricePerNight.ToString("N2") ?? "-")
+                        </dd>
+
+                        <dt class="col-sm-4">Capacity</dt>
+                        <dd class="col-sm-8">
+                            @(Model.RoomType?.Capacity ?? 0)
+                        </dd>
+
+                        <dt class="col-sm-4">Description</dt>
+                        <dd class="col-sm-8">
+                            @(Model.Description ?? "No description")
+                        </dd>
+
+                        <dt class="col-sm-4">Availability</dt>
+                        <dd class="col-sm-8">
+                            @if (Model.IsAvailable)
+                            {
+                                <span class="badge bg-success">
+                                    Available
+                                </span>
+                            }
+                            else
+                            {
+                                <span class="badge bg-danger">
+                                    Unavailable
+                                </span>
+                            }
+                        </dd>
+
+                    </dl>
+
+                    <div class="d-flex gap-2 mt-4">
+
+                        <a asp-action="Edit"
+                           asp-route-id="@Model.Id"
+                           class="btn btn-warning">
+                            Edit
+                        </a>
+
+                        <a asp-action="Index"
+                           class="btn btn-secondary">
+                            Back to List
+                        </a>
+
+                    </div>
+
+                </div>
+            </div>
+
+        </div>
+    </div>
+</div>

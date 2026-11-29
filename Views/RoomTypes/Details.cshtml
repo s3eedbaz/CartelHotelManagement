@@ -1,0 +1,64 @@
+@model CartelHotelManagement.Models.RoomType
+
+@{
+    ViewData["Title"] = "Room Type Details";
+}
+
+<div class="container py-5">
+    <div class="row justify-content-center">
+        <div class="col-md-8">
+
+            <h1 class="mb-4">Room Type Details</h1>
+
+            <div class="card shadow-sm">
+                <div class="card-body p-4">
+
+                    <dl class="row">
+
+                        <dt class="col-sm-4">ID</dt>
+                        <dd class="col-sm-8">@Model.Id</dd>
+
+                        <dt class="col-sm-4">Name</dt>
+                        <dd class="col-sm-8">@Model.Name</dd>
+
+                        <dt class="col-sm-4">Description</dt>
+                        <dd class="col-sm-8">
+                            @(Model.Description ?? "No description")
+                        </dd>
+
+                        <dt class="col-sm-4">Price Per Night</dt>
+                        <dd class="col-sm-8">
+                            @Model.PricePerNight.ToString("N2")
+                        </dd>
+
+                        <dt class="col-sm-4">Capacity</dt>
+                        <dd class="col-sm-8">@Model.Capacity</dd>
+
+                        <dt class="col-sm-4">Number of Rooms</dt>
+                        <dd class="col-sm-8">
+                            @Model.Rooms.Count
+                        </dd>
+
+                    </dl>
+
+                    <div class="mt-4 d-flex gap-2">
+
+                        <a asp-action="Edit"
+                           asp-route-id="@Model.Id"
+                           class="btn btn-warning">
+                            Edit
+                        </a>
+
+                        <a asp-action="Index"
+                           class="btn btn-secondary">
+                            Back to List
+                        </a>
+
+                    </div>
+
+                </div>
+            </div>
+
+        </div>
+    </div>
+</div>

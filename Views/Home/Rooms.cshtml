@@ -1,0 +1,174 @@
+
+@{
+    ViewData["Title"] = "Our Rooms";
+}
+
+<!-- Page Header -->
+<div class="container-fluid page-header mb-5 p-0"
+     style="background-image: url('/img/carousel-1.jpg');">
+    <div class="container py-5">
+        <div class="py-5">
+            <h1 class="display-3 text-white mb-3">
+                Our Rooms
+            </h1>
+
+            <p class="text-white">
+                Explore our accommodation options.
+            </p>
+        </div>
+    </div>
+</div>
+
+<!-- Rooms -->
+<div class="container-xxl py-5">
+    <div class="container">
+
+        <div class="text-center mb-5">
+            <h6 class="text-primary text-uppercase">
+                Accommodation
+            </h6>
+
+            <h1 class="mb-4">
+                Discover Our Rooms
+            </h1>
+        </div>
+
+        <div class="row g-4">
+
+            <!-- Standard -->
+            <div class="col-lg-4 col-md-6">
+                <div class="room-item shadow rounded overflow-hidden">
+
+                    <div class="position-relative">
+                        <img src="~/img/room-1.jpg"
+                             class="img-fluid w-100"
+                             alt="Standard Room">
+
+                        <small class="position-absolute start-0
+                               top-100 translate-middle-y
+                               bg-primary text-white rounded
+                               py-1 px-3 ms-4">
+                            Standard
+                        </small>
+                    </div>
+
+                    <div class="p-4 mt-2">
+
+                        <h5 class="mb-3">
+                            Standard Room
+                        </h5>
+
+                        <p>
+                            A welcoming and comfortable room
+                            suitable for guests looking for
+                            a relaxing stay.
+                        </p>
+
+                        <ul>
+                            <li>Comfortable bed</li>
+                            <li>Private bathroom</li>
+                            <li>Air conditioning</li>
+                        </ul>
+
+                        <a asp-controller="Home"
+                           asp-action="Booking"
+                           class="btn btn-primary w-100">
+                            Book This Room
+                        </a>
+
+                    </div>
+                </div>
+            </div>
+
+            <!-- Deluxe -->
+            <div class="col-lg-4 col-md-6">
+                <div class="room-item shadow rounded overflow-hidden">
+
+                    <div class="position-relative">
+                        <img src="~/img/room-2.jpg"
+                             class="img-fluid w-100"
+                             alt="Deluxe Room">
+
+                        <small class="position-absolute start-0
+                               top-100 translate-middle-y
+                               bg-primary text-white rounded
+                               py-1 px-3 ms-4">
+                            Deluxe
+                        </small>
+                    </div>
+
+                    <div class="p-4 mt-2">
+
+                        <h5 class="mb-3">
+                            Deluxe Room
+                        </h5>
+
+                        <p>
+                            An upgraded room with additional
+                            comfort and a refined atmosphere.
+                        </p>
+
+                        <ul>
+                            <li>Premium bedding</li>
+                            <li>Private bathroom</li>
+                            <li>Air conditioning</li>
+                        </ul>
+
+                        <a asp-controller="Home"
+                           asp-action="Booking"
+                           class="btn btn-primary w-100">
+                            Book This Room
+                        </a>
+
+                    </div>
+                </div>
+            </div>
+
+            <!-- Suite -->
+            <div class="col-lg-4 col-md-6">
+                <div class="room-item shadow rounded overflow-hidden">
+
+                    <div class="position-relative">
+                        <img src="~/img/room-3.jpg"
+                             class="img-fluid w-100"
+                             alt="Suite Room">
+
+                        <small class="position-absolute start-0
+                               top-100 translate-middle-y
+                               bg-primary text-white rounded
+                               py-1 px-3 ms-4">
+                            Suite
+                        </small>
+                    </div>
+
+                    <div class="p-4 mt-2">
+
+                        <h5 class="mb-3">
+                            Suite Room
+                        </h5>
+
+                        <p>
+                            A spacious accommodation designed
+                            for guests seeking a premium stay.
+                        </p>
+
+                        <ul>
+                            <li>Spacious living area</li>
+                            <li>Private bathroom</li>
+                            <li>Premium accommodation</li>
+                        </ul>
+
+                        <a asp-controller="Home"
+                           asp-action="Booking"
+                           class="btn btn-primary w-100">
+                            Book This Room
+                        </a>
+
+                    </div>
+                </div>
+            </div>
+
+        </div>
+
+    </div>
+</div>

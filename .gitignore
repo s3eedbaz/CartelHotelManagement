@@ -1,0 +1,27 @@
+
+# Visual Studio / VS Code
+.vs/
+.vscode/
+
+# Build files
+bin/
+obj/
+
+# User files
+*.user
+*.suo
+
+# Logs
+*.log
+
+# NuGet
+*.nupkg
+.nuget/
+
+# Temporary files
+tmp/
+temp/
+
+# OS files
+Thumbs.db
+.DS_Store

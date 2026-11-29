@@ -1,0 +1,69 @@
+@{
+    ViewData["Title"] = "Admin Dashboard";
+}
+
+<div class="container py-5">
+
+    <h1 class="mb-2">Admin Dashboard</h1>
+
+    <p class="text-muted mb-4">
+        Cartel Hotel Management
+    </p>
+
+    <div class="row g-4">
+
+        <div class="col-md-6 col-lg-3">
+            <div class="card shadow-sm p-3">
+                <h5>Rooms</h5>
+                <h2>@ViewBag.RoomsCount</h2>
+                <a asp-controller="Rooms"
+                   asp-action="Index">
+                    Manage Rooms
+                </a>
+            </div>
+        </div>
+
+        <div class="col-md-6 col-lg-3">
+            <div class="card shadow-sm p-3">
+                <h5>Room Types</h5>
+                <h2>@ViewBag.RoomTypesCount</h2>
+                <a asp-controller="RoomTypes"
+                   asp-action="Index">
+                    Manage Room Types
+                </a>
+            </div>
+        </div>
+
+        <div class="col-md-6 col-lg-3">
+            <div class="card shadow-sm p-3">
+                <h5>Customers</h5>
+                <h2>@ViewBag.CustomersCount</h2>
+            </div>
+        </div>
+
+        <div class="col-md-6 col-lg-3">
+            <div class="card shadow-sm p-3">
+                <h5>Bookings</h5>
+                <h2>@ViewBag.BookingsCount</h2>
+            </div>
+        </div>
+
+    </div>
+
+    <div class="mt-4 d-flex flex-wrap gap-2">
+
+        <a asp-controller="Rooms"
+           asp-action="Index"
+           class="btn btn-primary">
+            Manage Rooms
+        </a>
+
+        <a asp-controller="RoomTypes"
+           asp-action="Index"
+           class="btn btn-primary">
+            Manage Room Types
+        </a>
+
+    </div>
+
+</div>

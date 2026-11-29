@@ -1,0 +1,67 @@
+
+@model CartelHotelManagement.Models.Booking
+
+@{
+    ViewData["Title"] = "Add Booking";
+}
+
+<div class="container py-5">
+    <h2>Add Booking</h2>
+
+    <form asp-action="Create" method="post">
+        <div asp-validation-summary="All" class="text-danger"></div>
+
+        <div class="mb-3">
+            <label asp-for="CustomerId" class="form-label">Customer</label>
+            <select asp-for="CustomerId" asp-items="ViewBag.Customers"
+                    class="form-select">
+                <option value="">Select Customer</option>
+            </select>
+            <span asp-validation-for="CustomerId" class="text-danger"></span>
+        </div>
+
+        <div class="mb-3">
+            <label asp-for="RoomId" class="form-label">Room</label>
+            <select asp-for="RoomId" asp-items="ViewBag.Rooms"
+                    class="form-select">
+                <option value="">Select Room</option>
+            </select>
+            <span asp-validation-for="RoomId" class="text-danger"></span>
+        </div>
+
+        <div class="mb-3">
+            <label asp-for="CheckIn" class="form-label">Check-in</label>
+            <input asp-for="CheckIn" type="date" class="form-control" />
+            <span asp-validation-for="CheckIn" class="text-danger"></span>
+        </div>
+
+        <div class="mb-3">
+            <label asp-for="CheckOut" class="form-label">Check-out</label>
+            <input asp-for="CheckOut" type="date" class="form-control" />
+            <span asp-validation-for="CheckOut" class="text-danger"></span>
+        </div>
+
+        <div class="mb-3">
+            <label asp-for="Guests" class="form-label">Guests</label>
+            <input asp-for="Guests" type="number" class="form-control" />
+            <span asp-validation-for="Guests" class="text-danger"></span>
+        </div>
+
+        <div class="mb-3">
+            <label asp-for="Status" class="form-label">Status</label>
+            <select asp-for="Status" class="form-select">
+                <option value="Pending">Pending</option>
+                <option value="Confirmed">Confirmed</option>
+                <option value="Cancelled">Cancelled</option>
+            </select>
+        </div>
+
+        <div class="mb-3">
+            <label asp-for="SpecialRequests" class="form-label"></label>
+            <textarea asp-for="SpecialRequests" class="form-control"></textarea>
+        </div>
+
+        <button type="submit" class="btn btn-primary">Save</button>
+        <a asp-action="Index" class="btn btn-secondary">Back</a>
+    </form>
+</div>
