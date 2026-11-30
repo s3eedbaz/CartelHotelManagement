@@ -41,7 +41,7 @@ A hotel management web application built with **ASP.NET Core MVC** and **SQL Ser
 1. Clone the repository:
 
    ```bash
-   git clone https://github.com/YOUR-USERNAME/CartelHotelManagement.git
+   git clone https://github.com/s3eedbaz/CartelHotelManagement.git
    ```
 
 2. Open the project folder.
